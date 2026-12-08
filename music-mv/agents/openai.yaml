@@ -1,0 +1,4 @@
+interface:
+  display_name: "Code Music Video (music-mv)"
+  short_description: "6-step code-drawn animated music video pipeline with 10 native visual styles, beat-synced transitions, word-level lyrics, and headless Chrome rendering"
+  default_prompt: "Use $music-mv to analyze song.mp3 and build a beat-synced, code-drawn animated music video with native style, character consistency, and rhythm QA."

@@ -1,0 +1,59 @@
+{
+  "name": "Concentric Circle Promo Template (20s · 22 Shots · 60fps · 118 BPM)",
+  "mode": "circle",
+  "width": 1920,
+  "height": 1080,
+  "fps": 60,
+  "duration": 20.0,
+  "drop_time": 15.5,
+  "return_time": 17.5,
+  "bgm": "bgm/promo_bgm.wav",
+  "shots_dir": "shots",
+  "aligned_dir": "aligned",
+  "output": "review/circle_promo_preview.mp4",
+  "drop_sfx": {
+    "path": "bgm/water_drop.mp3",
+    "time": 15.5,
+    "volume": 0.85
+  },
+  "hflip_shots": ["s05", "s14", "s15"],
+  "ink_override": {},
+  "typography": {
+    "font_en": "fonts/CormorantGaramond-Italic.ttf",
+    "font_cjk": "fonts/NotoSerifSC-VF.ttf"
+  },
+  "finale": {
+    "title": "endlessly",
+    "title_px": 146,
+    "signature": "full cycle",
+    "signature_px": 156,
+    "return_time": 17.5,
+    "fade_out_start": 18.96,
+    "fade_out_end": 19.47,
+    "loop_blend_start": 19.5
+  },
+  "shots": [
+    { "id": "s01", "route": "ai_video",   "guide": "circle-mid",     "start": 0.000,  "end": 2.034,  "word": null,         "font_px": 0,   "ph_bg": "#0B2230", "ph_ring": "#68B4F2", "diam_frac": 0.54, "label": "【B·大物内圆】森林仰拍树冠之眼",   "cam_zoom": [1.000, 1.055, "smooth"], "prep": { "start": 0.0, "window": 3.5 } },
+    { "id": "s02", "route": "ai_video",   "guide": "circle-mid",     "start": 2.034,  "end": 4.068,  "word": null,         "font_px": 0,   "ph_bg": "#E9B824", "ph_ring": "#4A2E14", "diam_frac": 0.62, "label": "【B·大物内圆】向日葵花蕊与蜜蜂",   "cam_zoom": [1.000, 1.050, "smooth"], "prep": { "start": 0.0, "window": 3.5 } },
+    { "id": "s03", "route": "ai_video",   "guide": "circle-mid",     "start": 4.068,  "end": 5.085,  "word": null,         "font_px": 0,   "ph_bg": "#38200A", "ph_ring": "#A8661C", "diam_frac": 0.52, "label": "【B·大物内圆】野生蜂巢圆形巢心",   "cam_zoom": [1.000, 1.068, "in1.2"],  "prep": { "start": 0.0, "window": 2.2 } },
+    { "id": "s04", "route": "blender_3d", "guide": "circle-ripples", "start": 5.085,  "end": 6.102,  "word": null,         "font_px": 0,   "ph_bg": "#D8B37C", "ph_ring": "#6E401E", "diam_frac": 0.85, "label": "【B·大物内圆】古树年轮暖阳扫光",   "cam_zoom": [1.055, 1.000, "out1.6"] },
+    { "id": "s05", "route": "ai_video",   "guide": "circle-ripples", "start": 6.102,  "end": 7.119,  "word": null,         "font_px": 0,   "ph_bg": "#041226", "ph_ring": "#98C4E0", "diam_frac": 0.78, "label": "【B·大物内圆】深海沙丁鱼正圆风暴", "cam_zoom": [1.000, 1.072, "smooth"], "prep": { "start": 0.0, "window": 2.2 } },
+    { "id": "s06", "route": "code_2d",    "guide": "circle-mid",     "start": 7.119,  "end": 8.136,  "word": null,         "font_px": 0,   "ph_bg": "#F2EAD7", "ph_ring": "#36281C", "diam_frac": 0.58, "label": "【C·平面圆纹】植物图鉴手绘蒲公英", "cam_zoom": [1.000, 1.048, "smooth"] },
+    { "id": "s07", "route": "ai_video",   "guide": "circle-mid",     "start": 8.136,  "end": 8.898,  "word": "Nature",     "font_px": 94,  "ph_bg": "#16260E", "ph_ring": "#E8CC88", "diam_frac": 0.58, "label": "【B·大物内圆】自然草地带茎蒲公英", "cam_zoom": [1.000, 1.088, "in1.3"],  "prep": { "start": 0.0, "window": 2.0 } },
+    { "id": "s08", "route": "blender_3d", "guide": "circle-small",   "start": 8.898,  "end": 9.661,  "word": "Nature",     "font_px": 104, "ph_bg": "#3D8450", "ph_ring": "#A6E0B8", "diam_frac": 0.36, "label": "【B·大物内圆】翠绿荷叶中心露珠",   "cam_zoom": [1.000, 1.092, "in1.3"] },
+    { "id": "s09", "route": "blender_3d", "guide": "circle-mid",     "start": 9.661,  "end": 10.169, "word": "Nature",     "font_px": 114, "ph_bg": "#101216", "ph_ring": "#DFC3A6", "diam_frac": 0.66, "label": "【B·大物内圆】鹦鹉螺黄金螺旋剖面", "cam_zoom": [1.000, 1.102, "in1.4"] },
+    { "id": "s10", "route": "code_2d",    "guide": "circle-mid",     "start": 10.169, "end": 10.932, "word": "always",     "font_px": 124, "ph_bg": "#C8A474", "ph_ring": "#74C4DC", "diam_frac": 0.66, "label": "【B·大物内圆】枯枝圆鸟巢与蓝蛋",   "cam_zoom": [1.080, 1.000, "out1.8"] },
+    { "id": "s11", "route": "ai_video",   "guide": "circle-small",   "start": 10.932, "end": 11.695, "word": "always",     "font_px": 136, "ph_bg": "#22160E", "ph_ring": "#E88A14", "diam_frac": 0.34, "label": "【B·大物内圆】猫头鹰半脸琥珀圆眼", "cam_zoom": [1.000, 1.112, "in1.4"],  "prep": { "start": 0.0, "window": 1.8 } },
+    { "id": "s12", "route": "spin_still", "guide": "circle-mid",     "start": 11.695, "end": 12.203, "word": "always",     "font_px": 148, "ph_bg": "#CBE2EE", "ph_ring": "#A61C1C", "diam_frac": 0.62, "label": "【A·独立正圆】鲜切红心血橙横切",   "cam_zoom": [1.000, 1.098, "in1.4"] },
+    { "id": "s13", "route": "code_2d",    "guide": "circle-ripples", "start": 12.203, "end": 12.712, "word": "circles",    "font_px": 160, "ph_bg": "#091512", "ph_ring": "#B8D8D4", "diam_frac": 0.92, "label": "【C·平面圆纹】深林晨露圆蛛网",     "cam_zoom": [1.000, 1.118, "in1.5"] },
+    { "id": "s14", "route": "code_2d",    "guide": "circle-small",   "start": 12.712, "end": 13.220, "word": "circles",    "font_px": 172, "ph_bg": "#063C52", "ph_ring": "#CBEFF8", "diam_frac": 0.40, "label": "【B·大物内圆】海面大漩涡眼",       "cam_zoom": [1.000, 1.138, "in1.5"] },
+    { "id": "s15", "route": "ai_video",   "guide": "circle-small",   "start": 13.220, "end": 13.729, "word": "circles",    "font_px": 184, "ph_bg": "#0B1D3B", "ph_ring": "#E8EFF7", "diam_frac": 0.32, "label": "【B·大物内圆】卫星俯拍台风眼",     "cam_zoom": [1.000, 1.138, "in1.5"],  "prep": { "start": 0.0, "window": 1.6 } },
+    { "id": "s16", "route": "blender_3d", "guide": "circle-ripples", "start": 13.729, "end": 14.237, "word": "circles",    "font_px": 196, "ph_bg": "#2C5E2D", "ph_ring": "#F2C652", "diam_frac": 0.90, "label": "【B·大物内圆】金琥仙人掌螺旋刺",   "cam_zoom": [1.000, 1.142, "in1.5"] },
+    { "id": "s17", "route": "code_2d",    "guide": "circle-mid",     "start": 14.237, "end": 14.492, "word": "circles",    "font_px": 206, "ph_bg": "#071E2E", "ph_ring": "#28C8E8", "diam_frac": 0.54, "label": "【B·大物内圆】孔雀尾羽宝石眼斑",   "cam_zoom": [1.000, 1.175, "in1.6"] },
+    { "id": "s18", "route": "spin_still", "guide": "circle-mid",     "start": 14.492, "end": 14.746, "word": "circles",    "font_px": 216, "ph_bg": "#DCE5DC", "ph_ring": "#558C36", "diam_frac": 0.60, "label": "【B·大物内圆】碧绿莲蓬对称莲子",   "cam_zoom": [1.000, 1.180, "in1.6"] },
+    { "id": "s19", "route": "code_2d",    "guide": "circle-ripples", "start": 14.746, "end": 15.000, "word": "circles",    "font_px": 226, "ph_bg": "#040814", "ph_ring": "#84B4FF", "diam_frac": 0.90, "label": "【C·平面圆纹】北极星同心圆星轨",   "cam_zoom": [1.000, 1.188, "in1.6"] },
+    { "id": "s20", "route": "spin_still", "guide": "circle-mid",     "start": 15.000, "end": 15.254, "word": "circles",    "font_px": 236, "ph_bg": "#030305", "ph_ring": "#CFD4DC", "diam_frac": 0.62, "label": "【A·独立正圆】冷银满月微距环形山", "cam_zoom": [1.000, 1.192, "in1.6"] },
+    { "id": "s21", "route": "code_2d",    "guide": "circle-mid",     "start": 15.254, "end": 15.500, "word": "circles",    "font_px": 248, "ph_bg": "#020204", "ph_ring": "#FFA834", "diam_frac": 0.62, "label": "【A·独立正圆】日全食日冕火环沸点", "cam_zoom": [1.000, 1.205, "in1.7"] },
+    { "id": "s22", "route": "ai_video",   "guide": "circle-ripples", "start": 15.500, "end": 20.000, "word": "__FINALE__", "font_px": 0,   "ph_bg": "#020610", "ph_ring": "#5CC4FF", "diam_frac": 0.62, "label": "骤停水滴落水弹起与银蓝同心涟漪",   "cam_zoom": [1.060, 1.000, "out2.2"], "finale": true }
+  ]
+}

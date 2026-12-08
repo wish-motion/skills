@@ -1,0 +1,4 @@
+interface:
+  display_name: "Real Music (CC0 Acoustic BGM)"
+  short_description: "Compose commercial-safe video BGM with 40+ calibrated CC0 real-instrument recordings, cliff-drop mixdowns, 6-metric audio QA, and beat-synced seamless track extension"
+  default_prompt: "Use $real-music to compose an acoustic CC0 real-instrument soundtrack (or seamlessly extend my existing BGM track to match my video duration) and run objective audio QA checks."

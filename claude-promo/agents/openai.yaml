@@ -1,0 +1,4 @@
+interface:
+  display_name: "Claude Promo"
+  short_description: "5-step Claude-style horizon-arc & concentric-circle match-cut promo pipeline (AI video + Blender 3D + Code-to-Video + cliff-drop music)"
+  default_prompt: "Use $claude-promo to plan and build a 20-second 16:9 60fps horizon-arc (or concentric-circle) geometric match-cut promo video with cliff-drop music and seamless loop."

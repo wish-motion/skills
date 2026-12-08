@@ -1,3 +1,21 @@
-.DS_Store
 __pycache__/
+*.py[cod]
+.venv/
 node_modules/
+.DS_Store
+Thumbs.db
+
+# Downloaded CC0 sample libraries & user project outputs
+samples/
+out/
+review/
+raw_images/
+raw_videos/
+aligned/
+shots/
+*.wav
+*.mp3
+*.mp4
+*.mov
+*.blend
+*.blend1
